@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F0FA"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <!-- Road & Trees -->
+  <circle cx="140" cy="200" r="95" fill="#BBF7D0"/>
+  <circle cx="660" cy="180" r="110" fill="#86EFAC" opacity="0.65"/>
+  <rect x="0" y="380" width="800" height="220" fill="#334155"/>
+  <line x1="0" y1="490" x2="800" y2="490" stroke="#F8FAFC" stroke-width="8" stroke-dasharray="36 28" opacity="0.7"/>
+  <!-- Car Silhouette -->
+  <path d="M130 390 C145 335 190 280 260 250 L490 250 C560 250 615 295 655 340 L700 355 C720 362 728 380 725 402 L720 425 L120 425 Z" fill="#FFFFFF" stroke="#111C33" stroke-width="6"/>
+  <!-- Windows showing instructor & student -->
+  <path d="M265 268 L385 268 L385 335 L195 335 Z" fill="#DBEAFE" stroke="#111C33" stroke-width="4"/>
+  <path d="M405 268 L515 268 C550 272 585 300 605 335 L405 335 Z" fill="#DBEAFE" stroke="#111C33" stroke-width="4"/>
+  <!-- Student & Instructor heads -->
+  <circle cx="315" cy="302" r="20" fill="#FDBA74"/>
+  <path d="M292 335 C292 320 338 320 338 335" fill="#C4161C"/>
+  <circle cx="465" cy="298" r="21" fill="#FDBA74"/>
+  <path d="M440 335 C440 318 490 318 490 335" fill="#111C33"/>
+  <!-- Roof L-Board -->
+  <rect x="330" y="210" width="130" height="40" rx="8" fill="#FFFFFF" stroke="#111C33" stroke-width="4"/>
+  <text x="352" y="238" font-family="Arial, sans-serif" font-weight="900" font-size="24" fill="#C4161C">L</text>
+  <text x="374" y="236" font-family="Arial, sans-serif" font-weight="800" font-size="11" fill="#111C33">TRAINING</text>
+  <!-- Wheels -->
+  <circle cx="235" cy="425" r="52" fill="#0F172A"/>
+  <circle cx="235" cy="425" r="26" fill="#CBD5E1"/>
+  <circle cx="600" cy="425" r="52" fill="#0F172A"/>
+  <circle cx="600" cy="425" r="26" fill="#CBD5E1"/>
+  <!-- Dual-control badge -->
+  <rect x="260" y="90" width="280" height="54" rx="27" fill="#111C33"/>
+  <text x="400" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#FFFFFF">Dual-Control Coaching</text>
+</svg>

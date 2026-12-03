@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <!-- Track ground -->
+  <rect x="0" y="370" width="800" height="230" fill="#475569"/>
+  <ellipse cx="400" cy="480" rx="310" ry="65" stroke="#F8FAFC" stroke-width="5" stroke-dasharray="18 14" opacity="0.6"/>
+  <!-- Traffic Cones -->
+  <polygon points="150,430 175,355 190,355 215,430" fill="#EA580C"/>
+  <rect x="142" y="428" width="80" height="12" rx="4" fill="#C2410C"/>
+  <polygon points="600,445 625,370 640,370 665,445" fill="#EA580C"/>
+  <rect x="592" y="443" width="80" height="12" rx="4" fill="#C2410C"/>
+  <!-- Scooter / Two-Wheeler -->
+  <circle cx="305" cy="405" r="46" fill="#0F172A"/>
+  <circle cx="305" cy="405" r="22" fill="#E2E8F0"/>
+  <circle cx="505" cy="405" r="46" fill="#0F172A"/>
+  <circle cx="505" cy="405" r="22" fill="#E2E8F0"/>
+  <path d="M295 375 L370 365 L455 315 L485 265 L515 265 L505 390 L440 390 L385 385 Z" fill="#C4161C" stroke="#111C33" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Rider with Helmet -->
+  <path d="M360 315 L405 235 L445 255 L425 320 Z" fill="#111C33"/>
+  <circle cx="425" cy="200" r="32" fill="#FFFFFF" stroke="#111C33" stroke-width="5"/>
+  <path d="M428 188 H456 V208 H428 Z" fill="#38BDF8"/>
+  <!-- Label -->
+  <rect x="240" y="75" width="320" height="52" rx="26" fill="#C4161C"/>
+  <text x="400" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#FFFFFF">Two-Wheeler Track Training</text>
+</svg>
